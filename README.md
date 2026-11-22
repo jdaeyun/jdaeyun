@@ -13,7 +13,7 @@ I am an **MRes student and developer** working at the intersection of **Health S
 - Software Development & Tooling for Systematic Reviewers
 
 ### 🛠️ Current Project
-- **Meta-Ethnography Canvas**: A platform designed to streamline concept extraction, translation matrices, and audit logging in meta-ethnography.
+- **Meta-Ethnography Canvas**: An open-source, single-window browser workspace for Meta-Ethnography qualitative evidence synthesis, with reporting outputs structured around the eMERGe reporting guidance.
 
 ### 📬 Connect with me
 - Open an [Issue](https://github.com/jdaeyun/jdaeyun/issues) to reach out
