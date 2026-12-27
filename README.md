@@ -1,6 +1,6 @@
 ## Hi, I'm Dae Yun 👋
 
-I am an **MRes student and developer** working at the intersection of **Health Sciences** and **Data Science**. My focus is on Evidence Synthesis and developing open tools to enhance research transparency and reproducibility.
+I am an **MRes student and developer** working at the intersection of **Health Sciences** and **Data Science**.
 
 ### 🎓 Background
 - **MRes Health Research Student** | University of Stirling
@@ -8,12 +8,13 @@ I am an **MRes student and developer** working at the intersection of **Health S
 - **Registered Pharmacist (Japan)** | 15+ years of clinical practice as a community pharmacist
 
 ### 🔬 Research Interests
-- Evidence Synthesis (Qualitative Evidence Synthesis / Meta-ethnography)
+- Evidence Synthesis
 - Bayesian Modeling
 - Software Development & Tooling for Systematic Reviewers
 
 ### 🛠️ Current Project
 - **Meta-Ethnography Canvas**: An open-source, single-window browser workspace for Meta-Ethnography qualitative evidence synthesis, with reporting outputs structured around the eMERGe reporting guidance.
+- **MethodTrace**: A a rule-based tool for meta-research on how research papers report their practices and methods. It searches papers (PDF or JATS XML) for wording that reports an item and lists the sentences it found.
 
 ### 📬 Connect with me
 - Open an [Issue](https://github.com/jdaeyun/jdaeyun/issues) to reach out
